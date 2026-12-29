@@ -1,0 +1,356 @@
+[
+  {
+    "name": "fonts/display.ttf",
+    "source": "ovnstorage:fonts/display.ttf",
+    "bytes": 110884,
+    "sha256": "fc7287273e66929776e2ba54f144fe699080bec29f61bf649d70d871468aeade"
+  },
+  {
+    "name": "fonts/body.ttf",
+    "source": "ovnstorage:fonts/body.ttf",
+    "bytes": 876576,
+    "sha256": "29160a80ff49ddcab2c97711247e08b1fab27a484a329ce8b813d820dc559031"
+  },
+  {
+    "name": "fonts/mono.ttf",
+    "source": "ovnstorage:fonts/mono.ttf",
+    "bytes": 270224,
+    "sha256": "e6fd0d7e91550b3ed2b735d4312474362c4716edc4fc0577a0f61ed782d5aed1"
+  },
+  {
+    "name": "fonts/narrow.ttf",
+    "source": "ovnstorage:fonts/narrow.ttf",
+    "bytes": 123976,
+    "sha256": "e17b243cbf2e194890c561dbb63e515dc34e941ee1a7923748b336199b812f52"
+  },
+  {
+    "name": "fonts/cartoon.ttf",
+    "source": "ovnstorage:fonts/cartoon.ttf",
+    "bytes": 130760,
+    "sha256": "126a7c4db92d11e83360fb8cb120b880a5a619845fd545a7556d41e96d1aa9e7"
+  },
+  {
+    "name": "fonts/levelup.ttf",
+    "source": "ovnstorage:fonts/levelup.ttf",
+    "bytes": 25111640,
+    "sha256": "7fb39738ab18f10612d6f4595e2e8e47a0afdf34738460442d99cd0c344a4d90"
+  },
+  {
+    "name": "fonts/zahraaa.ttf",
+    "source": "ovnstorage:fonts/zahraaa.ttf",
+    "bytes": 86099,
+    "sha256": "4c244c410a7dadfb1e8fa2975c8e180c50b7643cf1d3d478b45168a243122063"
+  },
+  {
+    "name": "fonts/OFL-Inter.txt",
+    "source": "ovnstorage:fonts/OFL-Inter.txt",
+    "bytes": 4376,
+    "sha256": "5dd548d31a85f756e01d63e00d7faf1e324103ed3e9102fcbbabf2cc2db6dd39"
+  },
+  {
+    "name": "fonts/OFL-Outfit.txt",
+    "source": "ovnstorage:fonts/OFL-Outfit.txt",
+    "bytes": 4388,
+    "sha256": "e2a6bbb2589b85bac1690ec8f220b22a9c3af9bfda56df6391f7ab491c7a039f"
+  },
+  {
+    "name": "fonts/OFL-JetBrainsMono.txt",
+    "source": "ovnstorage:fonts/OFL-JetBrainsMono.txt",
+    "bytes": 4398,
+    "sha256": "c1ab7c666206842a02b35b30770dac0d7a10156ed401c9defc3f02a754d89e90"
+  },
+  {
+    "name": "assets/background.jpg",
+    "source": "ovnstorage:assets/background.jpg",
+    "bytes": 58852,
+    "sha256": "96577805742324484162dab3971c69620ee26966f0795a824d59be215acd015d"
+  },
+  {
+    "name": "assets/dana-background.jpg",
+    "source": "ovnstorage:assets/dana-background.jpg",
+    "bytes": 819325,
+    "sha256": "29c450989ccf45c725af10f6b8befed2375eeb6160a2580baaf26be2c8a96b46"
+  },
+  {
+    "name": "assets/dana-logo.png",
+    "source": "ovnstorage:assets/dana-logo.png",
+    "bytes": 313659,
+    "sha256": "4aa76a482e94fea5985ad1aa99755885e9064315ec745b28fce4d17eaba9bea6"
+  },
+  {
+    "name": "assets/iqc.jpg",
+    "source": "ovnstorage:assets/iqc.jpg",
+    "bytes": 143051,
+    "sha256": "1d35a2501a70bd0d27704c167e35160219d5f6374e7d136ef144cd661f6e1634"
+  },
+  {
+    "name": "assets/like.jpg",
+    "source": "ovnstorage:assets/like.jpg",
+    "bytes": 69672,
+    "sha256": "0075ac91f7b94add52c02055772ba70d3846c7ee5200d66cecc98e1ad48568c3"
+  },
+  {
+    "name": "assets/kirim.jpg",
+    "source": "ovnstorage:assets/kirim.jpg",
+    "bytes": 87599,
+    "sha256": "5ee41fa4fdb7aedfa304497cb108dafb5873316e7a7dc70def91a653a438924d"
+  },
+  {
+    "name": "games/quizzes/asahotak.json",
+    "source": "oblivinx:storage/json/game/games/asahotak.json",
+    "bytes": 35761,
+    "sha256": "4b4eff618242cb8415d574acfbbb00b1ebe8adb586ac5cd33e4cea148af687f7"
+  },
+  {
+    "name": "games/quizzes/asmaulhusna.json",
+    "source": "oblivinx:storage/json/game/games/asmaulhusna.json",
+    "bytes": 20702,
+    "sha256": "688e10da81ecbd4c615a967e0e90578b1811df0cbd1c58b54146fce04d5fad5b"
+  },
+  {
+    "name": "games/quizzes/caklontong.json",
+    "source": "oblivinx:storage/json/game/games/caklontong.json",
+    "bytes": 63889,
+    "sha256": "b2c5896ce90fd669f328663556fe02a03fb31fcbf8993bbe7f7bba90aee367ee"
+  },
+  {
+    "name": "games/quizzes/family100.json",
+    "source": "oblivinx:storage/json/game/games/family100.json",
+    "bytes": 1594707,
+    "sha256": "695422affbc83b7b433436a1edcf6201c1cc3a9049a1ab16ece999e75a5bfd72"
+  },
+  {
+    "name": "games/quizzes/kataacak.json",
+    "source": "oblivinx:storage/json/game/games/kataacak.json",
+    "bytes": 1562,
+    "sha256": "711a054b36a134ed69c4565f01185950b88f36ecb7d57cc7a26014c2ccdece9e"
+  },
+  {
+    "name": "games/quizzes/riddle.json",
+    "source": "oblivinx:storage/json/game/games/riddle.json",
+    "bytes": 2916,
+    "sha256": "3b1e11ce4e5432f78a658cdb188e7832c9033f0945e0a19e279369ea28c1a8c3"
+  },
+  {
+    "name": "games/quizzes/siapakahaku.json",
+    "source": "oblivinx:storage/json/game/games/siapakahaku.json",
+    "bytes": 41125,
+    "sha256": "05ef7998df146a3c343bbd7cec44ba5668bdde2e304d8a189ececb0c2eb4aac5"
+  },
+  {
+    "name": "games/quizzes/susunkata.json",
+    "source": "oblivinx:storage/json/game/games/susunkata.json",
+    "bytes": 34838,
+    "sha256": "89c93fde7bb86f528ce652273126019901c8154973c96f690fa3017f7bfbfb95"
+  },
+  {
+    "name": "games/quizzes/tebakbendera.json",
+    "source": "oblivinx:storage/json/game/games/tebakbendera.json",
+    "bytes": 2469,
+    "sha256": "97117d602ef3acad8c97893e96703acb91b7fbd88eca85760cc5e97a51a7545f"
+  },
+  {
+    "name": "games/quizzes/tebakbendera2.json",
+    "source": "oblivinx:storage/json/game/games/tebakbendera2.json",
+    "bytes": 26641,
+    "sha256": "2a4309932588b9acf2b5d3f83124d1d809ed996ab699b737c48365f2e28df887"
+  },
+  {
+    "name": "games/quizzes/tebakbendera-expanded.json",
+    "source": "oblivinx:storage/json/game/games/tebakbendera-expanded.json",
+    "bytes": 44274,
+    "sha256": "56d07a67cfb8faa913e4cd0c62a97a0413ed4e6f163215f96e31ca2b809f7188"
+  },
+  {
+    "name": "games/quizzes/tebakdrakor.json",
+    "source": "oblivinx:storage/json/game/games/tebakdrakor.json",
+    "bytes": 10700,
+    "sha256": "0f80bc6f18d25c60a18ef6bd6261c190d5b3cf4725e578cb87c7f9cd64c549c6"
+  },
+  {
+    "name": "games/quizzes/tebakepep.json",
+    "source": "oblivinx:storage/json/game/games/tebakepep.json",
+    "bytes": 16371,
+    "sha256": "31a77ef677be3626c37a50c2a2af26e3886729cf58845ab299ddfe5ed3a51fff"
+  },
+  {
+    "name": "games/quizzes/tebakfilm.json",
+    "source": "oblivinx:storage/json/game/games/tebakfilm.json",
+    "bytes": 3056,
+    "sha256": "2edbdfc363fc8c4c737bd65435889bdea06aa89ab53b2c56b5a92fded6457148"
+  },
+  {
+    "name": "games/quizzes/tebakgambar.json",
+    "source": "oblivinx:storage/json/game/games/tebakgambar.json",
+    "bytes": 233727,
+    "sha256": "2dcceb2c592407cff93d56f15251f263038016b58a3958870ce01769af415b5f"
+  },
+  {
+    "name": "games/quizzes/tebakhewan.json",
+    "source": "oblivinx:storage/json/game/games/tebakhewan.json",
+    "bytes": 2740,
+    "sha256": "2568151dcca24cbc5eb7a75593846f1c57ceec2ca3126918508c5c2989912dd8"
+  },
+  {
+    "name": "games/quizzes/tebakjkt48.json",
+    "source": "oblivinx:storage/json/game/games/tebakjkt48.json",
+    "bytes": 5381,
+    "sha256": "85cb69d3f36226ccdb4c59ade3494764eb1e6402d7d05ef8c47d53d715f2c63c"
+  },
+  {
+    "name": "games/quizzes/tebakkalimat.json",
+    "source": "oblivinx:storage/json/game/games/tebakkalimat.json",
+    "bytes": 10061,
+    "sha256": "9ffcd9f9c5b5cdc9dd6c847674a0196cda5eafc455a9611da81152f54a637fef"
+  },
+  {
+    "name": "games/quizzes/tebakkata.json",
+    "source": "oblivinx:storage/json/game/games/tebakkata.json",
+    "bytes": 28012,
+    "sha256": "98afe80d8b8b9abbb1a80876d55717d2633a5ff18769135ba8521399e4604586"
+  },
+  {
+    "name": "games/quizzes/tebakkimia.json",
+    "source": "oblivinx:storage/json/game/games/tebakkimia.json",
+    "bytes": 6647,
+    "sha256": "0588c96686013c79e5c71110791a126c4d71465d87be39191daece66d00fc15d"
+  },
+  {
+    "name": "games/quizzes/tebaklagu.json",
+    "source": "oblivinx:storage/json/game/games/tebaklagu.json",
+    "bytes": 2815,
+    "sha256": "52bdd10c57365b1bfbce46b99f0e4d7fc6c0eedc6b5551b1f2b07303e1cebd4f"
+  },
+  {
+    "name": "games/quizzes/tebaklirik.json",
+    "source": "oblivinx:storage/json/game/games/tebaklirik.json",
+    "bytes": 5819,
+    "sha256": "ec8e6750020ede72a13a7b225ddcc43d391dc320610f755f555c994e9046354d"
+  },
+  {
+    "name": "games/quizzes/tebaklogo.json",
+    "source": "oblivinx:storage/json/game/games/tebaklogo.json",
+    "bytes": 2692,
+    "sha256": "02e538b136452369fcc374b03e081ffca7c6bd1db0dc254329c7b819e5cb626e"
+  },
+  {
+    "name": "games/quizzes/tebakmakanan.json",
+    "source": "oblivinx:storage/json/game/games/tebakmakanan.json",
+    "bytes": 10910,
+    "sha256": "3f180aa597287528cec733bb66f6d5bf80ff2066d692169482500c68f28f6e6b"
+  },
+  {
+    "name": "games/quizzes/tebaknegara.json",
+    "source": "oblivinx:storage/json/game/games/tebaknegara.json",
+    "bytes": 2990,
+    "sha256": "7ce0656ab60ff4aecdd1dda484dfbdec3637504b6264cdf499093f0993c0e853"
+  },
+  {
+    "name": "games/quizzes/tebakprofesi.json",
+    "source": "oblivinx:storage/json/game/games/tebakprofesi.json",
+    "bytes": 2691,
+    "sha256": "00697a099ab4da436d193194810938ae086fa72b5f2df8ff49ca2deca22ad86f"
+  },
+  {
+    "name": "games/quizzes/tebaktebakan.json",
+    "source": "oblivinx:storage/json/game/games/tebaktebakan.json",
+    "bytes": 18963,
+    "sha256": "23a606440bcfc995725bb5e06a9332adefde463f608d93b78a67b50b6e1c4808"
+  },
+  {
+    "name": "games/quizzes/tekateki.json",
+    "source": "oblivinx:storage/json/game/games/tekateki.json",
+    "bytes": 2158,
+    "sha256": "4018215a6563251da5111d99632bbcda0f8a18695f10d09b999c79ad35fba372"
+  },
+  {
+    "name": "games/quizzes/tekateki-expanded.json",
+    "source": "oblivinx:storage/json/game/games/tekateki-expanded.json",
+    "bytes": 19077,
+    "sha256": "32421fccb64beafd6344a8da7932ff52e40a30833dd1cd61f49a58898b3f3ba2"
+  },
+  {
+    "name": "games/prompts/bucin.json",
+    "source": "oblivinx:storage/json/game/games/bucin.json",
+    "bytes": 36989,
+    "sha256": "a81dacf0700c4902200c1c27f5ccfff10e62e0a9685a373a5eee15fa68fb8975"
+  },
+  {
+    "name": "games/prompts/dare.json",
+    "source": "oblivinx:storage/json/game/games/dare.json",
+    "bytes": 6125,
+    "sha256": "2321e4d14319712e2aa6ff84cabe30f519540c4045ebf0cddcd392049a8de76d"
+  },
+  {
+    "name": "games/prompts/truth.json",
+    "source": "oblivinx:storage/json/game/games/truth.json",
+    "bytes": 4114,
+    "sha256": "3c0d6b10a472ac2e33692ce48e7540414e9c42abd747f0b95a38053b843eaa59"
+  },
+  {
+    "name": "games/prompts/renungan.json",
+    "source": "oblivinx:storage/json/game/games/renungan.json",
+    "bytes": 5702,
+    "sha256": "fc8e9526db3bb34ea69a680ac2e749e9fe1a65156b882a8df2d4fdfa3844e8ff"
+  },
+  {
+    "name": "games/prompts/tebakkabupaten.json",
+    "source": "oblivinx:storage/json/game/games/tebakkabupaten.json",
+    "bytes": 91343,
+    "sha256": "0d6b0ae832754b3cd96378ed26bfc98211003984e907dd4d78c5f6c7093b992f"
+  },
+  {
+    "name": "islami/asmaulhusna.json",
+    "source": "oblivinx:storage/json/game/islami/asmaulhusna.json",
+    "bytes": 20183,
+    "sha256": "15d3928e45d7916fe2cd4f0719c98acfc2089c9b95f543bdfb056d0ec620052e"
+  },
+  {
+    "name": "islami/bacaansholat.json",
+    "source": "oblivinx:storage/json/game/islami/bacaansholat.json",
+    "bytes": 13538,
+    "sha256": "6cd32f3d818a4cb06e639fb81844ea54bf09b738fa4e376908733f2d9577305a"
+  },
+  {
+    "name": "islami/doaharian.json",
+    "source": "oblivinx:storage/json/game/islami/doaharian.json",
+    "bytes": 11662,
+    "sha256": "f7e650dc709913b0f46ec240436d4c988b236a99dfa148b56c07eaf8e1b50828"
+  },
+  {
+    "name": "islami/kisahnabi.json",
+    "source": "oblivinx:storage/json/game/islami/kisahnabi.json",
+    "bytes": 13155,
+    "sha256": "a0d35fd26b9f241dff5cc5270ae8e1f1324dc11df6af29e4d43ed37b3694a735"
+  },
+  {
+    "name": "islami/niatsholat.json",
+    "source": "oblivinx:storage/json/game/islami/niatsholat.json",
+    "bytes": 6664,
+    "sha256": "8e452dfbf02843795f0f1f25f5a6e57d639e50514c126dedb023964bb4edd380"
+  },
+  {
+    "name": "islami/quotesislami.json",
+    "source": "oblivinx:storage/json/game/islami/quotesislami.json",
+    "bytes": 19412,
+    "sha256": "dba45f48e44d943e873fc349e3595e5f04c9835415efebb852941a4cabc13014"
+  },
+  {
+    "name": "islami/tahlil.json",
+    "source": "oblivinx:storage/json/game/islami/tahlil.json",
+    "bytes": 5705,
+    "sha256": "468032bcaddffeaf338b1f98fb333f15128a511edb948de76f700654a1d59d78"
+  },
+  {
+    "name": "primbon/artimimpi.json",
+    "source": "oblivinx:storage/json/game/primbon/artimimpi.json",
+    "bytes": 5112,
+    "sha256": "93eb5d7c3e12e802db8bf5132d353692fe78cb95b244df932f5d4fdf297055e1"
+  },
+  {
+    "name": "primbon/zodiak.json",
+    "source": "oblivinx:storage/json/game/primbon/zodiak.json",
+    "bytes": 4785,
+    "sha256": "60588927cba09d07a693ed30490ca05d7059e0eaae73b34d71848e0160eb426d"
+  }
+]

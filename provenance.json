@@ -1,0 +1,83 @@
+[
+  {
+    "file": "brat.js",
+    "sourceSha256": "656b5586376fb708d3694c331842184024dd3fbebbd71a1c260380df3cb7f360",
+    "exports": [
+      "generateBrat"
+    ],
+    "adaptation": "Readable TypeScript reconstruction in ../brat.ts"
+  },
+  {
+    "file": "codesnap.js",
+    "sourceSha256": "eeabd0da56ceb882fd1a2e4eeeb9a187d78d580ec5d45e3de04677555973fe80",
+    "exports": [
+      "generateCodeSnap",
+      "THEMES"
+    ]
+  },
+  {
+    "file": "fakedana.js",
+    "sourceSha256": "f983a73fd4d54c82ae5ef6c10fe3b5346649e3b12fbbee6acf5d31e37bfa5bc6",
+    "exports": [
+      "generateFakeDana"
+    ]
+  },
+  {
+    "file": "fakeIQC.js",
+    "sourceSha256": "59aae399069433f78e5ad5f8c7dbde54a0b4733b9dae0090497fec4fba640929",
+    "exports": [
+      "generateIQC"
+    ]
+  },
+  {
+    "file": "fakeNewspaper.js",
+    "sourceSha256": "e5d890ae6c5c5b6cb2c2f15e66b9dfbbac38ce4ec93fa9f62287e0d30a32907b",
+    "exports": [
+      "createFakeNewspaper"
+    ]
+  },
+  {
+    "file": "fakeNgl.js",
+    "sourceSha256": "7d3de1ca2037415fa1e014a3ee4a97fa36d49588974d8ca0e3b3bdbd77552609",
+    "exports": [
+      "generateFakeNgl",
+      "NGL_PRESETS"
+    ]
+  },
+  {
+    "file": "fakeStory.js",
+    "sourceSha256": "4c43cabf6ec48428a30e966c79b62784c81723687deb0e7760723683f58ec8f1",
+    "exports": [
+      "createFakeStory"
+    ]
+  },
+  {
+    "file": "fakeTweet.js",
+    "sourceSha256": "d480f5f80b371e71f507de338be96dcc6a0cec01fa283b44e104afe283a5e24d",
+    "exports": [
+      "createFakeTweet"
+    ]
+  },
+  {
+    "file": "moviePoster.js",
+    "sourceSha256": "1d06442270e6c86f06b1c5774d86e338dd38e092ea574c67c6503a40af1764fe",
+    "exports": [
+      "createMoviePoster",
+      "GENRES"
+    ]
+  },
+  {
+    "file": "wantedPoster.js",
+    "sourceSha256": "79425009881783688ca987f830f6c0d00e8c81ec985cf2e531b503fe58deb589",
+    "exports": [
+      "createWantedPoster"
+    ]
+  },
+  {
+    "file": "ytmp3Thumb.js",
+    "sourceSha256": "4a5bdc7a25dfa25d65a4ef64881abfb78d4ab73f8e0aa89ec9a405ae4472b270",
+    "exports": [
+      "createYtmp3Thumb"
+    ]
+  }
+]

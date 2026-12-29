@@ -1,0 +1,42 @@
+{
+  "pembuka": {
+    "arab": "اِلَى حَضْرَةِ النَّبِيِّ صَلَّى اللّٰهُ عَلَيْهِ وَسَلَّمَ وَاَلِهِ وَسَلَّمَ الْفَاتِحَة",
+    "latin": "Ilaa hadrotin nabiyyi shallallahu 'alaihi wa sallama al-fatihah",
+    "terjemahan": "Untuk hadirat Nabi Muhammad SAW, bacaan Al-Fatihah"
+  },
+  "alfatihah": {
+    "arab": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ ١ اَلْحَمْدُ لِلّٰهِ رَبِّ الْعٰلَمِيْنَ ٢ الرَّحْمٰنِ الرَّحِيْمِ ٣ مٰلِكِ يَوْمِ الدِّيْنِ ٤ اِيَّاكَ نَعْبُدُ وَاِيَّاكَ نَسْتَعِيْنُ ٥ اِهْدِنَا الصِّرَاطَ الْمُسْتَقِيْمَ ٦ صِرَاطَ الَّذِيْنَ اَنْعَمْتَ عَلَيْهِمْ ٦ غَيْرِ الْمَغْضُوْبِ عَلَيْهِمْ وَلَا الضَّآلِّيْنَ ٧",
+    "latin": "Bismillahirrahmanirrahim. Alhamdu lillahi rabbil 'alamin. Arrahmanirrahim. Maliki yaumiddin. Iyyaka na'budu wa iyyaka nasta'in. Ihdinashshiratal mustaqim. Shiratal ladzina an'amta 'alaihim ghairil maghdubi 'alaihim waladhdhallin",
+    "terjemahan": "Dengan nama Allah Yang Maha Pengasih lagi Maha Penyayang. Segala puji bagi Allah Tuhan semesta alam. Yang Maha Pengasih lagi Maha Penyayang. Yang menguasai hari pembalasan. Hanya kepada-Mu kami menyembah dan hanya kepada-Mu kami mohon pertolongan. Tunjukilah kami jalan yang lurus. Yaitu jalan orang-orang yang telah Engkau beri nikmat, bukan jalan mereka yang dimurkai dan bukan pula jalan mereka yang sesat"
+  },
+  "bacaan1": {
+    "arab": "اَللّٰهُ لَآ اِلٰهَ اِلَّا هُوَ الْحَىُّ الْقَيُّومُ",
+    "latin": "Allahu laa ilaha illa huwal hayyul qayyum",
+    "terjemahan": "Allah, tidak ada tuhan selain Dia. Yang Maha Hidup, Yang Maha Jaga"
+  },
+  "bacaan2": {
+    "arab": "سُبْحَانَ اللّٰهِ وَالْحَمْدُ لِلّٰهِ وَلَآ اِلٰهَ اِلَّا اللّٰهُ وَاللّٰهُ اَكْبَرُ",
+    "latin": "Subhanallahi walhamdu lillahi wa laa ilaha illallahu wallahu akbar",
+    "terjemahan": "Maha Suci Allah, segala puji bagi Allah, tidak ada tuhan selain Allah, Allah Maha Besar"
+  },
+  "bacaan3": {
+    "arab": "لَآ اِلٰهَ اِلَّا اللّٰهُ وَحْدَهُ لَاشَرِيْكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ يُحْيِى وَيُمِيتُ وَهُوَ حَىٌّ لَّايَمُوْتُ بِيَدِهِ الْخَيْرُ وَهُوَ عَلٰى كُلِّ شَىْءٍ قَدِيْرٌ",
+    "latin": "Laa ilaha illallahu wahdahu la syarika lah, lahul mulku wa lahul hamdu yuhyi wa yumitu wa huwa hayyun la yamutu biyadihil khairu wa huwa 'ala kulli syai'in qadir",
+    "terjemahan": "Tidak ada tuhan selain Allah Yang Maha Esa, tidak ada sekutu bagi-Nya. Bagi-Nya kerajaan dan bagi-Nya segala pujian. Dia yang menghidupkan dan mematikan. Dia Yang Hidup dan tidak akan mati. Di tangan-Nya segala kebaikan dan Dia Maha Kuasa atas segala sesuatu"
+  },
+  "bacaan4": {
+    "arab": "سُبْحَانَ اللّٰهِ وَالْحَمْدُ لِلّٰهِ وَلَآ اِلٰهَ اِلَّا اللّٰهُ وَاللّٰهُ اَكْبَرُ وَلَا حَوْلَ وَلَا قُوَّةَ اِلَّا بِااللّٰهِ الْعَلِىِّ الْعَظِيْمِ",
+    "latin": "Subhanallahi walhamdu lillahi wa laa ilaha illallahu wallahu akbar wa la haula wa la quwwata illa billahil 'aliyyil 'adzim",
+    "terjemahan": "Maha Suci Allah, segala puji bagi Allah, tidak ada tuhan selain Allah, Allah Maha Besar, tiada daya dan kekuatan kecuali dengan pertolongan Allah Yang Maha Tinggi lagi Maha Agung"
+  },
+  "bacaan5": {
+    "arab": "اَللّٰهُمَّ صَلِّ عَلٰى سَيِّدِنَا مُحَمَّدٍ وَعَلٰى اَلِ سَيِّدِنَا مُحَمَّدٍ",
+    "latin": "Allahumma shalli 'ala sayyidina Muhammad wa 'ala ali sayyidina Muhammad",
+    "terjemahan": "Ya Allah, limpahkanlah rahmat kepada junjungan kami Nabi Muhammad dan kepada keluarga junjungan kami Nabi Muhammad"
+  },
+  "penutup": {
+    "arab": "اَلْفَاتِحَة اِلٰى حَضْرَةِ رَسُوْلِ اللّٰهِ صَلَّى اللّٰهُ عَلَيْهِ وَسَلَّمَ وَاِلٰى اَصْحَابِهِ وَاَزْوَاجِهِ وَاَوْلَادِهِ وَاَهْلِ بَيْتِهِ الْكِرَامِ وَاِلٰى جَمِيْعِ الْاَنْبِيَاءِ وَالْمُرْسَلِيْنَ وَاِلٰى مَلَائِكَةِ اللّٰهِ الْمُقَرَّبِيْنَ وَاِلٰى جَمِيْعِ الشُّهَدَاءِ وَالصَّالِحِيْنَ وَاِلٰى اَهْلِ الْقُبُوْرِ مِنَ الْمُسْلِمِيْنَ وَالْمُسْلِمَاتِ وَالْمُؤْمِنِيْنَ وَالْمُؤْمِنَاتِ اَلْفَاتِحَة",
+    "latin": "Al-fatihah ila hadrati rasulillah shallallahu 'alaihi wa sallama wa ila ashabih wa azwajih wa auladih wa ahli baitihil kiram wa ila jami'il anbiya-i wal mursalin wa ila malaikatillahil muqarrabin wa ila jami'isy syuhada-i wash shalihin wa ila ahlil quburi minal muslimina wal muslimat wal mu'minina wal mu'minat al-fatihah",
+    "terjemahan": "Al-Fatihah untuk hadirat Rasulullah SAW, para sahabat, istri-istri, anak-anak, keluarga beliau yang mulia, para nabi dan rasul, malaikat-malaikat yang dekat kepada Allah, para syuhada, orang-orang shaleh, dan seluruh ahli kubur dari kaum muslimin dan muslimat, mu'minin dan mu'minat. Al-Fatihah"
+  }
+}

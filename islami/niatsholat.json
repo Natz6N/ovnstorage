@@ -1,0 +1,87 @@
+{
+  "subuh": {
+    "sendiri": {
+      "arab": "اُصَلِّى فَرْضَ الصُّبْحِ رَكْعَتَيْنِ مُسْتَقْبِلَ الْقِبْلَةِ اَدَاءً لِلّٰهِ تَعَالَى",
+      "latin": "Ushalli fardhas subhi rak'ataini mustaqbilal qiblati adaa-an lillaahi ta'aala",
+      "terjemahan": "Aku berniat shalat fardhu Shubuh dua raka'at menghadap kiblat karena Allah Ta'ala"
+    },
+    "imam": {
+      "arab": "اُصَلِّى فَرْضَ الصُّبْحِ رَكْعَتَيْنِ مُسْتَقْبِلَ الْقِبْلَةِ اِمَامًا لِلّٰهِ تَعَالَى",
+      "latin": "Ushalli fardhas subhi rak'ataini mustaqbilal qiblati imaman lillaahi ta'aala",
+      "terjemahan": "Aku berniat shalat fardhu Shubuh dua raka'at menghadap kiblat sebagai imam karena Allah Ta'ala"
+    },
+    "makmum": {
+      "arab": "اُصَلِّى فَرْضَ الصُّبْحِ رَكْعَتَيْنِ مُسْتَقْبِلَ الْقِبْلَةِ مَأْمُومًا لِلّٰهِ تَعَالَى",
+      "latin": "Ushalli fardhas subhi rak'ataini mustaqbilal qiblati makmuman lillaahi ta'aala",
+      "terjemahan": "Aku berniat shalat fardhu Shubuh dua raka'at menghadap kiblat sebagai makmum karena Allah Ta'ala"
+    }
+  },
+  "dzuhur": {
+    "sendiri": {
+      "arab": "اُصَلِّى فَرْضَ الظُّهْرِ اَرْبَعَ رَكَعَاتٍ مُسْتَقْبِلَ الْقِبْلَةِ اَدَاءً لِلّٰهِ تَعَالَى",
+      "latin": "Ushalli fardhadh dzuhri arba'a raka'atim mustaqbilal qiblati adaa-an lillaahi ta'aala",
+      "terjemahan": "Aku berniat shalat fardhu Dzuhur empat raka'at menghadap kiblat karena Allah Ta'ala"
+    },
+    "imam": {
+      "arab": "اُصَلِّى فَرْضَ الظُّهْرِ اَرْبَعَ رَكَعَاتٍ مُسْتَقْبِلَ الْقِبْلَةِ اِمَامًا لِلّٰهِ تَعَالَى",
+      "latin": "Ushalli fardhadh dzuhri arba'a raka'atim mustaqbilal qiblati imaman lillaahi ta'aala",
+      "terjemahan": "Aku berniat shalat fardhu Dzuhur empat raka'at menghadap kiblat sebagai imam karena Allah Ta'ala"
+    },
+    "makmum": {
+      "arab": "اُصَلِّى فَرْضَ الظُّهْرِ اَرْبَعَ رَكَعَاتٍ مُسْتَقْبِلَ الْقِبْلَةِ مَأْمُومًا لِلّٰهِ تَعَالَى",
+      "latin": "Ushalli fardhadh dzuhri arba'a raka'atim mustaqbilal qiblati makmuman lillaahi ta'aala",
+      "terjemahan": "Aku berniat shalat fardhu Dzuhur empat raka'at menghadap kiblat sebagai makmum karena Allah Ta'ala"
+    }
+  },
+  "ashar": {
+    "sendiri": {
+      "arab": "اُصَلِّى فَرْضَ الْعَصْرِ اَرْبَعَ رَكَعَاتٍ مُسْتَقْبِلَ الْقِبْلَةِ اَدَاءً لِلّٰهِ تَعَالَى",
+      "latin": "Ushalli fardhal 'ashri arba'a raka'atim mustaqbilal qiblati adaa-an lillaahi ta'aala",
+      "terjemahan": "Aku berniat shalat fardhu 'Ashar empat raka'at menghadap kiblat karena Allah Ta'ala"
+    },
+    "imam": {
+      "arab": "اُصَلِّى فَرْضَ الْعَصْرِ اَرْبَعَ رَكَعَاتٍ مُسْتَقْبِلَ الْقِبْلَةِ اِمَامًا لِلّٰهِ تَعَالَى",
+      "latin": "Ushalli fardhal 'ashri arba'a raka'atim mustaqbilal qiblati imaman lillaahi ta'aala",
+      "terjemahan": "Aku berniat shalat fardhu 'Ashar empat raka'at menghadap kiblat sebagai imam karena Allah Ta'ala"
+    },
+    "makmum": {
+      "arab": "اُصَلِّى فَرْضَ الْعَصْرِ اَرْبَعَ رَكَعَاتٍ مُسْتَقْبِلَ الْقِبْلَةِ مَأْمُومًا لِلّٰهِ تَعَالَى",
+      "latin": "Ushalli fardhal 'ashri arba'a raka'atim mustaqbilal qiblati makmuman lillaahi ta'aala",
+      "terjemahan": "Aku berniat shalat fardhu 'Ashar empat raka'at menghadap kiblat sebagai makmum karena Allah Ta'ala"
+    }
+  },
+  "maghrib": {
+    "sendiri": {
+      "arab": "اُصَلِّى فَرْضَ الْمَغْرِبِ ثَلٰثَ رَكَعَاتٍ مُسْتَقْبِلَ الْقِبْلَةِ اَدَاءً لِلّٰهِ تَعَالَى",
+      "latin": "Ushalli fardhal maghribi thalatha raka'atim mustaqbilal qiblati adaa-an lillaahi ta'aala",
+      "terjemahan": "Aku berniat shalat fardhu Maghrib tiga raka'at menghadap kiblat karena Allah Ta'ala"
+    },
+    "imam": {
+      "arab": "اُصَلِّى فَرْضَ الْمَغْرِبِ ثَلٰثَ رَكَعَاتٍ مُسْتَقْبِلَ الْقِبْلَةِ اِمَامًا لِلّٰهِ تَعَالَى",
+      "latin": "Ushalli fardhal maghribi thalatha raka'atim mustaqbilal qiblati imaman lillaahi ta'aala",
+      "terjemahan": "Aku berniat shalat fardhu Maghrib tiga raka'at menghadap kiblat sebagai imam karena Allah Ta'ala"
+    },
+    "makmum": {
+      "arab": "اُصَلِّى فَرْضَ الْمَغْرِبِ ثَلٰثَ رَكَعَاتٍ مُسْتَقْبِلَ الْقِبْلَةِ مَأْمُومًا لِلّٰهِ تَعَالَى",
+      "latin": "Ushalli fardhal maghribi thalatha raka'atim mustaqbilal qiblati makmuman lillaahi ta'aala",
+      "terjemahan": "Aku berniat shalat fardhu Maghrib tiga raka'at menghadap kiblat sebagai makmum karena Allah Ta'ala"
+    }
+  },
+  "isya": {
+    "sendiri": {
+      "arab": "اُصَلِّى فَرْضَ الْعِشَآءِ اَرْبَعَ رَكَعَاتٍ مُسْتَقْبِلَ الْقِبْلَةِ اَدَاءً لِلّٰهِ تَعَالَى",
+      "latin": "Ushalli fardhal 'isyaa-i arba'a raka'atim mustaqbilal qiblati adaa-an lillaahi ta'aala",
+      "terjemahan": "Aku berniat shalat fardhu 'Isya empat raka'at menghadap kiblat karena Allah Ta'ala"
+    },
+    "imam": {
+      "arab": "اُصَلِّى فَرْضَ الْعِشَآءِ اَرْبَعَ رَكَعَاتٍ مُسْتَقْبِلَ الْقِبْلَةِ اِمَامًا لِلّٰهِ تَعَالَى",
+      "latin": "Ushalli fardhal 'isyaa-i arba'a raka'atim mustaqbilal qiblati imaman lillaahi ta'aala",
+      "terjemahan": "Aku berniat shalat fardhu 'Isya empat raka'at menghadap kiblat sebagai imam karena Allah Ta'ala"
+    },
+    "makmum": {
+      "arab": "اُصَلِّى فَرْضَ الْعِشَآءِ اَرْبَعَ رَكَعَاتٍ مُسْتَقْبِلَ الْقِبْلَةِ مَأْمُومًا لِلّٰهِ تَعَالَى",
+      "latin": "Ushalli fardhal 'isyaa-i arba'a raka'atim mustaqbilal qiblati makmuman lillaahi ta'aala",
+      "terjemahan": "Aku berniat shalat fardhu 'Isya empat raka'at menghadap kiblat sebagai makmum karena Allah Ta'ala"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+/assets/** -text
+/fonts/** -text
+/gallery/** -text
+/games/** -text
+/islami/** -text
+/primbon/** -text
+/manifest.json -text
+/provenance.json -text
